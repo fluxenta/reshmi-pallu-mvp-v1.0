@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-linen: #FAF0E6;
+  --color-alice-blue: #F0F8FF;
+  --color-lavender: #E6E6FA;
+  --color-misty-rose: #FFE4E1;
+  --color-thistle: #D8BFD8;
+  --color-soft-black: #2D2D2D;
+  --color-deep-plum: #3B2A4A;
+  --shadow-cta: 0px 2px 8px rgba(0,0,0,0.08);
+}
+
+body {
+  background-color: var(--color-linen);
+  color: var(--color-soft-black);
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--color-deep-plum);
+}
+
+.announcement-bar p {
+  font-family: 'DM Sans', sans-serif;
+  color: #2D2D2D;
+}
+.announcement-bar strong {
+  font-weight: 700;
+}
